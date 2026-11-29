@@ -21,6 +21,8 @@ Has been tested on a mobile phone and the site is working and responsive.
 
 The CSS provides the dark theme, responsive layouts, and mobile breakpoints. Project screenshots are stored alongside the HTML and referenced using relative file paths, so they load both locally and when hosted.
 
+The contact section has placeholder information on purpose, since this is for an assignment and I do not intend to share this website. If I ever do, I will update it to have my contact info.
+
 ## Files
 
 ```
