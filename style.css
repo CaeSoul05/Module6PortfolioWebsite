@@ -235,7 +235,8 @@ img {
   margin: 20px 0;
   font-size: clamp(1.75rem, 3vw, 2.8rem);
   line-height: 1;
-  overflow-wrap: anywhere;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 .skill-pills,
