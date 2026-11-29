@@ -39,5 +39,7 @@ Portfolio project/
 ## Deployment steps
 
 1 - Code was developed in Visual Studio Code then uploaded to github.
+
 2 - Code was then uploaded as a live site via github-pages
+
 3 - Edits are made in Visual studio code for testing, then redone in github
