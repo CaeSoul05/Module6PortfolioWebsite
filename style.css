@@ -339,8 +339,7 @@ img {
 
 .project-card > img {
   width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
+  object-fit: conatin;
   object-position: top;
   border-bottom: 1px solid var(--line);
 }
