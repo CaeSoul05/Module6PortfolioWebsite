@@ -17,6 +17,8 @@ The page is organized into four sections:
 
 The JavaScript adds the current year to the footer, toggles the navigation menu on smaller screens, updates the active navigation item as the visitor scrolls, and reveals content as it enters the viewport. If reduced motion is enabled in the visitor's system settings, the reveal animation is skipped.
 
+Has been tested on a mobile phone and the site is working and responsive.
+
 The CSS provides the dark theme, responsive layouts, and mobile breakpoints. Project screenshots are stored alongside the HTML and referenced using relative file paths, so they load both locally and when hosted.
 
 ## Files
